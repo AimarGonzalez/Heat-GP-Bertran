@@ -13,7 +13,7 @@ HEAT Tournament Manager is a web application designed to manage tournaments for 
 
 ## 🎮 Live Application
 
-**Try it now**: [HEAT Tournament Manager](https://your-username.github.io/HEAT-Tournament-Manager/)
+**Try it now**: [HEAT Tournament Manager](https://aimargonzalez.github.io/Heat-GP-Bertran/)
 
 <div style="display: flex; justify-content: space-around;">
   <img src="./src/assets/screenshots/tournament-manager-screenshot-1.png" alt="Screenshot 1" style="width: 45%; height: auto;" />
@@ -44,8 +44,8 @@ HEAT Tournament Manager supports the following tournament structure:
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/your-username/HEAT-Tournament-Manager.git
-   cd HEAT-Tournament-Manager
+   git clone https://github.com/AimarGonzalez/Heat-GP-Bertran.git
+   cd Heat-GP-Bertran
    ```
 
 2. Install dependencies
